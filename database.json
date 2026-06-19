@@ -1,0 +1,36 @@
+{
+    "slides": [],
+    "apps": [],
+    "games": [
+        {
+            "id": "6a356df20f575",
+            "name": "Offroad legends",
+            "developer": "Modcombo",
+            "version": "1.1.0",
+            "category": "Arcade",
+            "mod_features": "Unlimited coins",
+            "icon_url": "https:\/\/apkvision.org\/wp-content\/uploads\/2026\/04\/otr-2-140x140.png",
+            "screenshots": [
+                "https:\/\/img.apkvision.org\/otr-2\/otr-2-1.webp",
+                "https:\/\/img.apkvision.org\/otr-2\/otr-2-3.webp",
+                "https:\/\/img.apkvision.org\/otr-2\/otr-2-2.webp",
+                "https:\/\/img.apkvision.org\/otr-2\/otr-2-4.webp"
+            ],
+            "apk_url": "https:\/\/dl.apkvision.org\/otr-2-off-the-road-2\/OTR2-v1.1.0-mod-apkvision.apk",
+            "rating": 4.5,
+            "description": "OTR 2 (Off the Road 2) is set to redefine extreme off-road simulation with an expansive world 30 times larger than its predecessor",
+            "downloads": 0,
+            "added_at": 1781886450
+        }
+    ],
+    "info": [],
+    "admin": {
+        "username": "admin",
+        "password_hash": "$2y$10$HWoB9WDGsA7TFVfks9Ok9uxO2d3aqbQ3IPoS\/I0UnPxVmC912cflO"
+    },
+    "stats": {
+        "total_visits": 5,
+        "total_duration_seconds": 1450,
+        "session_count": 5
+    }
+}
