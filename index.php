@@ -1,5 +1,5 @@
 <?php
-$page_title = "AN1 Clone - Free Modded Games & Apps";
+$page_title = "ModHub | Home of Modded apks";
 require_once 'header.php';
 
 $db_file = 'database.json';
@@ -7,6 +7,7 @@ $db = ['slides' => [], 'apps' => [], 'games' => [], 'info' => []];
 
 if (file_exists($db_file)) {
     $db = json_decode(file_get_contents($db_file), true) ?: $db;
+
 }
 
 // Fetch query filters
@@ -66,14 +67,14 @@ $is_filtered = ($search !== '' || $category !== '' || $type !== '');
                 <?php endforeach; ?>
             </div>
             <?php if (count($db['slides']) > 1): ?>
-                <button class="slide-control prev" onclick="moveSlide(-1)">&lsaquo;</button>
-                <button class="slide-control next" onclick="moveSlide(1)">&rsaquo;</button>
+                <button class="slide-control prev" onclick="moveSlide(-1)">&larr;</button>
+                <button class="slide-control next" onclick="moveSlide(1)">&rarr;</button>
             <?php endif; ?>
         </section>
     <?php else: ?>
         <section class="hero-fallback">
             <div class="hero-content">
-                <h1>AN1 Android Mods</h1>
+                <h1>apk hub</h1>
                 <p>Get premium unlocked versions of your favorite apps and games with verified secure downloads.</p>
                 <a href="#games-section" class="btn btn-primary">Browse Games</a>
             </div>

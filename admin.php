@@ -83,7 +83,7 @@ $avg_stay_formatted = floor($avg_stay / 60) . 'm ' . ($avg_stay % 60) . 's';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Dashboard - AN1 Mod Site</title>
+    <title>Admin Dashboard - apkhub Site</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
@@ -93,7 +93,7 @@ $avg_stay_formatted = floor($avg_stay / 60) . 'm ' . ($avg_stay % 60) . 's';
         <!-- Sidebar -->
         <aside class="admin-sidebar">
             <div class="admin-logo">
-                <h2>AN1<span>ADMIN</span></h2>
+                <h2>apkhub<span>ADMIN</span></h2>
             </div>
             <!-- Mobile sidebar toggle -->
             <button id="admin-menu-toggle" class="hamburger" style="display:none;" aria-label="Toggle admin menu">

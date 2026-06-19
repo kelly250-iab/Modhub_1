@@ -1,5 +1,20 @@
 {
-    "slides": [],
+    "slides": [
+        {
+            "id": "slide001",
+            "title": "Premium Modded Games",
+            "description": "Download unlimited modded games with exclusive features",
+            "image_url": "https:\/\/placehold.co\/1200x300\/1a202c\/00c853?text=Premium+Modded+Games",
+            "target_url": "#games-section"
+        },
+        {
+            "id": "slide002",
+            "title": "Exclusive Modded Apps",
+            "description": "Access premium features unlocked in popular apps",
+            "image_url": "https:\/\/placehold.co\/1200x300\/1a202c\/00c853?text=Modded+Apps",
+            "target_url": "#apps-section"
+        }
+    ],
     "apps": [],
     "games": [
         {
@@ -19,7 +34,7 @@
             "apk_url": "https:\/\/dl.apkvision.org\/otr-2-off-the-road-2\/OTR2-v1.1.0-mod-apkvision.apk",
             "rating": 4.5,
             "description": "OTR 2 (Off the Road 2) is set to redefine extreme off-road simulation with an expansive world 30 times larger than its predecessor",
-            "downloads": 0,
+            "downloads": 1,
             "added_at": 1781886450
         }
     ],
@@ -29,8 +44,8 @@
         "password_hash": "$2y$10$HWoB9WDGsA7TFVfks9Ok9uxO2d3aqbQ3IPoS\/I0UnPxVmC912cflO"
     },
     "stats": {
-        "total_visits": 5,
-        "total_duration_seconds": 1450,
-        "session_count": 5
+        "total_visits": 7,
+        "total_duration_seconds": 3130,
+        "session_count": 7
     }
 }

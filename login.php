@@ -42,7 +42,7 @@ $expired = isset($_GET['expired']) && $_GET['expired'] == 1;
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Login - AN1 Mod Site</title>
+    <title>Admin Login - apkhub Site</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
@@ -50,7 +50,7 @@ $expired = isset($_GET['expired']) && $_GET['expired'] == 1;
     <div class="login-container">
         <div class="login-card">
             <div class="login-logo">
-                <h1>AN1<span>ADMIN</span></h1>
+                <h1>apkhub<span>ADMIN</span></h1>
             </div>
             
             <?php if ($expired): ?>

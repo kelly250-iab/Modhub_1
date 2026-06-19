@@ -1,5 +1,5 @@
 <?php
-$page_title = "Mod Games - AN1 Clone";
+$page_title = "ModHub | Home of Modded apks";
 require_once 'header.php';
 
 $db_file = 'database.json';

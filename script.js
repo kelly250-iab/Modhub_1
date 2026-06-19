@@ -1,5 +1,5 @@
 // ==============================
-// AN1 Clone - Main JavaScript
+// apkhub - Main JavaScript
 // ==============================
 
 // ---- Analytics Tracking ----

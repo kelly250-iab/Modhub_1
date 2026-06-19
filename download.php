@@ -24,7 +24,7 @@ foreach ($db[$type] as $entry) {
 
 if (!$item) {
     header("Location: index.php");
-    exit;
+    exit;   
 }
 
 // Handle download count increment and redirect

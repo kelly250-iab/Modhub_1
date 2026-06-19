@@ -27,8 +27,9 @@ sort($header_categories);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo isset($page_title) ? htmlspecialchars($page_title) . " - AN1 Mod" : "AN1 Clone - Download Mod Games & Apps"; ?></title>
+    <title><?php echo isset($page_title) ? htmlspecialchars($page_title) . " - apkhub" : "apkhub - Download Modded Games & Apps"; ?></title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="junior_hacks.ico">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
