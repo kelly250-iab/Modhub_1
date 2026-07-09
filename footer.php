@@ -18,7 +18,7 @@
             <div class="footer-social">
                 <h4>Follow Us</h4>
                 <p>Stay updated with the latest mod releases.</p>
-                <p>Developed by Junior_Hax</p>
+                <p>Developed by Junior hacks</p>
                 <div class="social-icons">
                     <span class="social-icon">📢 <a href="https://t.me/+l9XlI-z63Lw3YjRk">Telegram</a></span>
                     <span class="social-icon">💬 <a href="https://discord.gg/eP4T3Nq64B">Discord</a></span>
